@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>iceylouis-max · 个人主页</title>
+<title>Your Name | Academic Profile</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#f7f7f1;color:#172f45;font:16px/1.7 system-ui,sans-serif;--line:#172f4533;--sky:#97cced;--horizon:#ffdfae;--sun:#fff7ce;--far:#83a6c4;--mid:#426e96;--near:#163958}
@@ -16,33 +16,55 @@ nav{gap:clamp(14px,3vw,36px);font-size:15px}
 a,button{color:inherit;text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:5px}
 button{background:transparent;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:23px;cursor:pointer}
-.hero{position:relative;overflow:hidden;border-radius:24px;height:clamp(470px,61vh,660px);background:linear-gradient(var(--sky),var(--horizon) 74%)}
+.hero{position:relative;overflow:hidden;border-radius:24px;height:clamp(450px,55vh,540px);background:linear-gradient(var(--sky),var(--horizon) 74%)}
 .art{position:absolute;bottom:0;width:100%;height:100%}
-.intro{position:relative;padding:clamp(32px,6vw,80px) 6%}
+.intro{position:relative;padding:clamp(32px,4vw,58px) 6%}
 small,footer{font:13px/1.6 monospace;letter-spacing:.08em}
-h1{font-size:clamp(36px,7.4vw,94px);letter-spacing:-.065em;line-height:1.12;margin:14px 0 18px}
+h1{font-size:clamp(36px,7.4vw,94px);letter-spacing:-.065em;line-height:1.12;margin:12px 0 14px}
 p{margin:0}
-.link{display:inline-flex;gap:24px;align-items:center;background:#132d46;color:white;border-radius:40px;padding:10px 22px;margin-top:26px;font-weight:600}
+.link{display:inline-flex;gap:24px;align-items:center;background:#132d46;color:white;border-radius:40px;padding:10px 22px;margin-top:20px;font-size:14px;font-weight:600}
 .night .link{background:white;color:#132d46}
 .night .birds,body:not(.night) .stars{display:none}
-section{display:grid;grid-template-columns:1fr 2fr;gap:20px;padding:44px 2%;align-items:baseline}
+section{display:grid;grid-template-columns:30% 1fr;gap:20px;padding:44px 2%;align-items:baseline}
 h2{margin:0;font-size:23px}
 footer{border-top:1px solid var(--line);padding:22px 0}
+section+section,article+article{border-top:1px solid var(--line)}
+article+article{margin-top:24px;padding-top:24px}
+article small{float:right;margin:5px 0 0 10px}
+small{text-transform:uppercase;font-weight:600}
+h2{line-height:1.2;letter-spacing:-.035em}
+h3,.lead{font:normal clamp(21px,2vw,26px)/1.4 Georgia,serif;margin:0 0 8px}
+ul{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+li{border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:13px}
+summary,.resources{font-size:14px;font-weight:600;margin-top:12px}
+summary{cursor:pointer;width:fit-content}
+summary:hover{text-decoration:underline}
 @media(max-width:700px){
 .brand{font-size:0;gap:0}
+nav{font-size:13px;gap:12px}
+button{width:34px;height:34px}
+.brand svg{width:28px}
+.link{padding:9px 15px;gap:12px}
+.art{max-width:660px}
 header{padding:18px 0}
-.hero{height:495px}
+.hero{height:500px}
 .art{height:62%;width:155%;right:0}
-.intro{padding:36px 7%}
+.intro{padding:30px 7%}
 .intro p{font-size:14px}
 section{grid-template-columns:1fr;gap:8px;padding:30px 2%}
 }
+@media(max-width:355px){.brand{display:none}nav{width:100%}}
 </style>
 </head>
 <body id="top">
 <header>
-<a class="brand" href="#top" aria-label="首页"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path fill="currentColor" d="M0 29 15 3 30 29H24L15 13 6 29ZM29 13 38 29H33L26 18Z"/></svg>iceylouis-max</a>
-<nav><a href="#about">关于我</a><a href="#projects">项目</a><button type="button" aria-label="夜间模式" aria-pressed="false">☾</button></nav>
+<a class="brand" href="#top" aria-label="Home"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path fill="currentColor" d="M0 29 15 3 30 29H24L15 13 6 29ZM29 13 38 29H33L26 18Z"/></svg>Your Name</a>
+<nav>
+<a href="#research">Research</a>
+<a href="#publications">Publications</a>
+<a href="#contact">Contact</a>
+<button type="button" aria-label="Dark mode" aria-pressed="false">☾</button>
+</nav>
 </header>
 <main>
 <div class="hero">
@@ -60,16 +82,56 @@ section{grid-template-columns:1fr;gap:8px;padding:30px 2%}
 <g id="forest"></g>
 </svg>
 <div class="intro">
-<small>你好，欢迎来访</small>
-<h1>iceylouis-max</h1>
-<p>这里是我的个人主页，记录项目和沿途的想法。</p>
-<a class="link" href="https://github.com/iceylouis-max">GitHub <span aria-hidden="true">↗</span></a>
+<small>Academic position</small>
+<h1>Your Name</h1>
+<p>Department or Research Group<br>University or Institute</p>
+<a class="link" href="#publications">Selected publications <span aria-hidden="true">↓</span></a>
 </div>
 </div>
-<section id="about"><h2>关于我</h2><p>你好，我是 iceylouis-max。你可以在 GitHub 上找到我，看看我最近在做什么。</p></section>
-<section id="projects"><h2>项目</h2><a href="https://github.com/iceylouis-max/iceylouis-max.github.io">个人主页 · 查看页面源码 ↗</a></section>
+<section id="research">
+  <h2>Research</h2>
+  <div>
+    <p class="lead">I study [central research question]. I use [methods or data] to understand [specific problem] and its implications for [field or community].</p>
+    <ul><li>Primary research area</li><li>Related topic</li><li>Methodology</li></ul>
+  </div>
+</section>
+<section id="publications">
+  <h2>Selected publications</h2>
+  <div>
+    <article>
+      <small>Year</small>
+      <h3>Title of the featured paper</h3>
+      <p><strong>Your Name</strong>, Coauthor, Coauthor</p>
+      <em>Journal or conference name</em>
+      <details><summary>Abstract</summary><p>[State the problem, describe the approach, and summarize the main finding.]</p></details>
+      <!-- Add PDF, DOI, code and data links here when available. -->
+    </article>
+    <article>
+      <small>Year</small>
+      <h3>Title of another selected paper</h3>
+      <p>Coauthor, <strong>Your Name</strong></p>
+      <em>Journal or conference name</em>
+      <details><summary>Abstract</summary><p>[Summarize the contribution and explain why it matters for the field.]</p></details>
+    </article>
+  </div>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <div>
+    <article><small>Year</small><h3>Degree in Field of Study</h3><p>University or Institute</p></article>
+    <article><small>Year</small><h3>Previous degree and field</h3><p>University or Institute</p></article>
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <div>
+    <p class="lead">name@example.edu</p>
+    <p>Department · Institution · City, Country</p>
+    <p class="resources">[Academic CV] &nbsp; [Google Scholar] &nbsp; [ORCID]</p>
+  </div>
+</section>
 </main>
-<footer><span>© iceylouis-max</span><a href="#top">回到顶部 ↑</a></footer>
+<footer><span>© Your Name</span><a href="#top">Back to top ↑</a></footer>
 <script>
 const button = document.querySelector('button')
 button.onclick = () => {
