@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iceylouis-max · 个人主页</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f1;color:#172f45;font:16px/1.7 system-ui,sans-serif;--line:#172f4533;--sky:#97cced;--horizon:#ffdfae;--sun:#fff7ce;--far:#83a6c4;--mid:#426e96;--near:#163958}
+body.night{background:#101e30;color:#edf4ff;--line:#ffffff38;--sky:#102349;--horizon:#a490bc;--sun:#f3f4ff;--far:#54628a;--mid:#273e68;--near:#0a172c}
+header,main,footer{width:min(1100px,90%);margin:auto}
+header,footer,nav,.brand{display:flex;align-items:center;justify-content:space-between}
+header{padding:26px 0}
+.brand{gap:10px;font-weight:750;font-size:19px}
+nav{gap:clamp(14px,3vw,36px);font-size:15px}
+a,button{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+button{background:transparent;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:23px;cursor:pointer}
+.hero{position:relative;overflow:hidden;border-radius:24px;height:clamp(470px,61vh,660px);background:linear-gradient(var(--sky),var(--horizon) 74%)}
+.art{position:absolute;bottom:0;width:100%;height:100%}
+.intro{position:relative;padding:clamp(32px,6vw,80px) 6%}
+small,footer{font:13px/1.6 monospace;letter-spacing:.08em}
+h1{font-size:clamp(36px,7.4vw,94px);letter-spacing:-.065em;line-height:1.12;margin:14px 0 18px}
+p{margin:0}
+.link{display:inline-flex;gap:24px;align-items:center;background:#132d46;color:white;border-radius:40px;padding:10px 22px;margin-top:26px;font-weight:600}
+.night .link{background:white;color:#132d46}
+.night .birds,body:not(.night) .stars{display:none}
+section{display:grid;grid-template-columns:1fr 2fr;gap:20px;padding:44px 2%;align-items:baseline}
+h2{margin:0;font-size:23px}
+footer{border-top:1px solid var(--line);padding:22px 0}
+@media(max-width:700px){
+.brand{font-size:0;gap:0}
+header{padding:18px 0}
+.hero{height:495px}
+.art{height:62%;width:155%;right:0}
+.intro{padding:36px 7%}
+.intro p{font-size:14px}
+section{grid-template-columns:1fr;gap:8px;padding:30px 2%}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top" aria-label="首页"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path fill="currentColor" d="M0 29 15 3 30 29H24L15 13 6 29ZM29 13 38 29H33L26 18Z"/></svg>iceylouis-max</a>
+<nav><a href="#about">关于我</a><a href="#projects">项目</a><button type="button" aria-label="夜间模式" aria-pressed="false">☾</button></nav>
+</header>
+<main>
+<div class="hero">
+<svg class="art" viewBox="0 0 1100 560" preserveAspectRatio="none" aria-hidden="true">
+<g class="stars" fill="white">
+<circle cx="690" cy="62" r="2"/><circle cx="806" cy="105" r="2"/><circle cx="970" cy="50" r="2"/><circle cx="1020" cy="190" r="2"/><circle cx="735" cy="216" r="1.6"/><circle cx="548" cy="97" r="1.5"/>
+</g>
+<circle cx="881" cy="177" r="72" fill="var(--sun)"/>
+<path class="birds" d="M691 145q10 -3 16 5 3 -10 14 -12 M743 120q7 -2 12 4 4 -8 11 -8 M746 171q6 -2 10 3 2 -6 9 -8" fill="none" stroke="currentColor" stroke-width="2"/>
+<path fill="var(--far)" d="M0 358 112 402 263 365 390 389 581 302 634 323 782 203 821 244 845 237 954 323 1100 205V560H0Z"/>
+<path fill="#fff" opacity=".72" d="M634 323 782 203 821 244 845 237 912 290 845 253 828 266 794 239 803 273 769 249 743 280 747 258Z"/>
+<path fill="var(--mid)" d="M0 396 151 445 321 384 385 398 554 342 703 389 899 299 930 308 1100 236V560H0Z"/>
+<path fill="var(--near)" d="M0 422Q120 426 280 491T710 464L1100 332V560H0Z"/>
+<defs><path id="pine" fill="var(--near)" d="M0 0 -9 29 -5 27 -15 51 -9 48 -20 76H20L9 48 15 51 5 27 9 29Z"/></defs>
+<g id="forest"></g>
+</svg>
+<div class="intro">
+<small>你好，欢迎来访</small>
+<h1>iceylouis-max</h1>
+<p>这里是我的个人主页，记录项目和沿途的想法。</p>
+<a class="link" href="https://github.com/iceylouis-max">GitHub <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+<section id="about"><h2>关于我</h2><p>你好，我是 iceylouis-max。你可以在 GitHub 上找到我，看看我最近在做什么。</p></section>
+<section id="projects"><h2>项目</h2><a href="https://github.com/iceylouis-max/iceylouis-max.github.io">个人主页 · 查看页面源码 ↗</a></section>
+</main>
+<footer><span>© iceylouis-max</span><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const button = document.querySelector('button')
+button.onclick = () => {
+  const night = document.body.classList.toggle('night')
+  button.setAttribute('aria-pressed', String(night))
+  button.textContent = night ? '☀' : '☾'
+}
+const forest = document.querySelector('#forest')
+for (let x = 650; x < 1130; x += 8) {
+  const scale = (x - 600) / 420 * (.45 + .65 * Math.sin(x)**2)
+  const y = 464 - (x - 710) * .338 - scale * 65
+  const tree = document.createElementNS(forest.namespaceURI, 'use')
+  tree.setAttribute('href','#pine')
+  tree.setAttribute('transform', 'translate('+x+' '+y+') scale('+scale+')')
+  forest.append(tree)
+}
+</script>
+</body>
+</html>
